@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Fujii Kaze - 굿즈</title>
+
+<style>
+  :root {
+    --bg: #faf7f3;
+    --accent: #111;
+    --muted: #6b6b6b;
+    --card: #fff;
+    --radius-lg: 24px;
+    --radius-md: 12px;
+  }
+
+  body {
+    font-family: "Inter", sans-serif;
+    background-color: var(--bg);
+    color: var(--accent);
+    margin: 0;
+    padding: 0;
+  }
+
+  header {
+    background: var(--card);
+    border: 1.5px solid var(--accent);
+    border-radius: var(--radius-lg);
+    padding: 24px 0;
+    margin: 40px auto;
+    width: 90%;
+    max-width: 900px;
+    text-align: center;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+
+  nav {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    font-size: 0.9rem;
+  }
+
+  nav a {
+    text-decoration: none;
+    color: var(--accent);
+    transition: 0.2s;
+  }
+
+  nav a:hover {
+    opacity: 0.6;
+  }
+
+  main {
+    background: var(--card);
+    border: 1.5px solid var(--accent);
+    border-radius: var(--radius-lg);
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto 40px;
+    padding: 40px;
+    text-align: center;
+  }
+
+  .song-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 32px;
+    justify-items: center;
+  }
+
+  .song-card {
+    background: var(--card);
+    border: 1.5px solid var(--accent);
+    border-radius: var(--radius-md);
+    width: 200px;
+    padding: 12px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  }
+
+  .song-card img {
+    width: 100%;
+    height: 200px;
+    border-radius: var(--radius-md);
+    object-fit: cover;
+    border: 1px solid var(--muted);
+  }
+
+  .song-title {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-top: 8px;
+  }
+
+  footer {
+    text-align: center;
+    font-size: 0.8rem;
+    color: var(--muted);
+    margin-bottom: 40px;
+  }
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Fujii Kaze</h1>
+  <nav>
+    <a href="index.html">화보</a>
+    <a href="songs.html">곡</a>
+    <a href="schedule.html">공연일정</a>
+    <a href="band.html">밴드 소개</a>
+    <a href="goods.html">굿즈</a>
+  </nav>
+</header>
+
+<main>
+  <div class="song-grid">
+    <div class="song-card">
+      <img src="MY FLOWER'S HERH.png" alt="굿즈 이미지">
+      <div class="song-title">MY FLOWER'S HERE hat</div>
+    </div>
+
+    <div class="song-card">
+      <img src="SUN T.png" alt="굿즈 이미지">
+      <div class="song-title">Wind SUN T-shirt</div>
+    </div>
+
+    <div class="song-card">
+      <img src="sun t2.png" alt="굿즈 이미지">
+      <div class="song-title">Feelin' Go(o)d T-shirt [Soda]</div>
+    </div>
+
+    <div class="song-card">
+      <img src="Happy Curry Dish.png" alt="굿즈 이미지">
+      <div class="song-title">Happy Curry Dish</div>
+    </div>
+  </div>
+</main>
+
+<footer>UNIVERSAL SIGMA 010-3088-2447</footer>
+
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fujii Kaze - 화보</title>
+  <style>
+    :root{
+      --bg: #faf7f3;
+      --accent: #111;
+      --muted: #6b6b6b;
+      --card: #fff;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --gap: 18px;
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+      background:var(--bg); color:var(--accent); -webkit-font-smoothing:antialiased;
+      padding:32px;
+    }
+
+    .container{max-width:1100px;margin:0 auto}
+
+    header{
+      display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;
+      background:var(--card);
+      border:1.5px solid var(--accent);
+      border-radius:var(--radius-lg);
+      padding:24px;
+      text-align:center;
+      flex-direction:column;
+      gap:12px;
+    }
+
+    header h1{font-size:20px;margin:0}
+
+    nav {
+      display:flex;
+      gap:24px;
+      font-size:0.9rem;
+    }
+    nav a {
+      text-decoration:none;
+      color:var(--accent);
+      transition:0.2s;
+    }
+    nav a:hover{opacity:0.6}
+
+    .photo-grid{
+      display:grid;
+      gap:var(--gap);
+      grid-template-columns:repeat(auto-fit, minmax(220px, 1fr));
+      margin-top:32px;
+    }
+
+    .photo-card{
+      background:var(--card);
+      border-radius:var(--radius-md);
+      overflow:hidden;
+      box-shadow:0 6px 18px rgba(17,17,17,0.06);
+      transition:transform .16s ease,box-shadow .16s ease;
+    }
+    .photo-card:hover{transform:translateY(-6px);box-shadow:0 18px 30px rgba(17,17,17,0.08)}
+
+    .photo-card img{
+      width:100%;
+      display:block;
+      border-bottom:1px solid #eee;
+      border-radius:var(--radius-md);
+    }
+
+    .caption{
+      padding:12px;
+      font-size:14px;
+      color:var(--accent);
+      text-align:center;
+    }
+
+    footer {
+      text-align:center;
+      font-size:0.8rem;
+      color:var(--muted);
+      margin-top:40px;
+    }
+
+    @media (max-width:480px){
+      body{padding:18px}
+      header h1{font-size:16px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Fujii Kaze</h1>
+      <nav>
+        <a href="index.html">화보</a>
+        <a href="songs.html">곡</a>
+        <a href="schedule.html">공연일정</a>
+        <a href="band.html">밴드 소개</a>
+        <a href="goods.html">굿즈</a>
+      </nav>
+    </header>
+
+    <section class="photo-grid">
+      <div class="photo-card">
+        <img src="love1.jpg" alt="Prama 화보">
+        <div class="caption"></div>
+      </div>
+      <div class="photo-card">
+        <img src="love2.jpg" alt="Masshiro 화보">
+        <div class="caption"></div>
+      </div>
+      <div class="photo-card">
+        <img src="love3.jpg" alt="Matsuri 화보">
+        <div class="caption"></div>
+      </div>
+      <div class="photo-card">
+        <img src="love4.jpg" alt="Damn 화보">
+        <div class="caption"></div>
+      </div>
+      <div class="photo-card">
+        <img src="love5.jpg" alt="Hana 화보">
+        <div class="caption"></div>
+      </div>
+      <div class="photo-card">
+        <img src="love6.jpg" alt="Seishun 화보">
+        <div class="caption"></div>
+      </div>
+    </section>
+  </div>
+
+  <footer>UNIVERSAL SIGMA 010-3088-2447</footer>
+</body>
+</html>
